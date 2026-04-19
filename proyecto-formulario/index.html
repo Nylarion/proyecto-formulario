@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Formulario</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<form id="formulario">
+    <h1>Sistemas Operativos</h1>
+    <div id="imagen">
+        <img src="/assets/img/background.png" alt="">
+    </div>
+    <div>
+        <h3>Nombre</h3>
+        <input type="text">
+
+        <h3>Apellido</h3>
+        <input type="text">
+    </div>
+
+    <div>
+        <h3>Fecha de Nacimiento</h3>
+        <input type="date" name="" id="">
+    </div>
+    
+    <div>
+        <h3>Genero:</h3>
+        <select name="genero" id="genero">
+            <option value="hombre">Hombre</option>
+            <option value="mujer">Mujer</option>
+            <option value="no-decir">Prefiero no decirlo</option>
+        </select>
+    </div>
+
+    <div>
+        <h3>¿Qué sistema operativo usas?</h3>
+        <label><input type="radio" name="sistema" id="">Windows</label>
+        <label><input type="radio" name="sistema" id="">Linux</label>
+        <label><input type="radio" name="sistema" id="">MacOS</label>
+    </div>
+    
+    <div>
+        <h3>¿Qué dispositivos usas?</h3>
+        <label><input type="checkbox" name="dispositivo" id="">PC de escritorio</label>
+        <label><input type="checkbox" name="dispositivo" id="">Laptop</label>
+        <label><input type="checkbox" name="dispositivo" id="">Otros</label>
+    </div>
+    <button type="submit">Enviar</button>
+</form>
+
+<script src="/assets/js/script.js"></script>
+</body>
+</html>
